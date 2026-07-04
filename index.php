@@ -12,7 +12,7 @@
     <meta name="description" content="Sistem Pengurusan Cuti Pekerja Pembersihan untuk memohon cuti">
     <link rel="shortcut icon" href="iconlogo.png" type="image/x-icon">
 
-    <title>myCleave System</title>
+    <title>Sistem MyCleave</title> <!--mycleave System-->
     <style>
       body, html {
         height: 100%;
